@@ -1,0 +1,168 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to right, #000000, #a54800);
+            background-size: cover;        /* Makes image fill screen */
+            background-position: center;   /* Centers image */
+            background-repeat: no-repeat;  /* Prevents tiling */
+        }
+        .login-card{
+            background:rgb(0, 0, 0);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+        .login-card h2 {
+            color: #fff;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .form-group {
+            width: 100%;
+            margin-bottom: 20px;
+            align-content: center;
+        }
+        label{
+            color: #fff;
+            display: block;
+            margin-bottom: 5px;
+        }
+        input{
+            width: auto;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        input:focus {
+            outline: none;
+            border-color: #ff6600;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #ff0000;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        button:hover {
+            transform: scale(1.05);
+            background: #cd5200;
+        }
+        button:active {
+            transform: scale(0.95);
+        }
+        .error {
+            color: #ff0000;
+            font-size: 14px;        
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .footer-text {
+            color: #fff;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .password-group {
+            position: relative;
+            margin-bottom: 15px;
+        }
+        .password-group input[type="password"] {
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        .toggle {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #007BFF;
+            font-size: 14px;
+            user-select: none;
+            z-index: 10;
+        }
+        .show-password {
+            display: flex;
+            align-items: center;
+            margin-top: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            gap: 4px;
+        }
+        .show-password input{
+            width: auto;
+            margin: 0;
+        }
+        .show-password input[type="checkbox"] {
+            display: inline-block;
+            width: auto;
+            margin: 0;
+        }
+
+/* MENU STYLES */
+        .menu{
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.8);
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            align-items: center;
+        }
+
+        .menu ul {
+            position: absolute;
+            top: 50px;
+            right: 20px;
+            list-style: none;
+            display: none;
+            gap: 10px;
+            background: rgba(0, 0, 0, 0.9);
+            padding: 10px;
+            border-radius: 5px;
+            flex-direction: column;
+        }
+        .menu a{
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        #menu-toggle {
+            width: auto;
+            height: auto;
+            right: 20px;
+            top: 5px;
+            left: 20px;
+            background: none;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            color: #000000;
+            padding: 10px;
+            position: relative;
+            margin-right: auto;
+        }
+        #menu-list.show {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+    
+        
